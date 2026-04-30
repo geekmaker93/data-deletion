@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Data Deletion Request</title>
+</head>
+<body>
+  <h2>Request Data Deletion</h2>
+  <p>If you would like to delete your account data, please email us at 
+     <a href="mailto:yourgmailaddress@gmail.com?subject=Data Deletion Request">
+       geekmaker686@gmail.com
+     </a>.
+  </p>
+  <p>We will process your request within 30 days.</p>
+</body>
+</html>
